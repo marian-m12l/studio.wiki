@@ -24,8 +24,55 @@ You'll see that there are more subtleties, that you can control what the user ca
 # User Interface
 
 ## Main layout
+
 ## Library
+
 ## Editor
+
+The editor is the place where you make story packs. It is composed of two panes:
+- To the right, a canvas containing the graph defining your story pack,
+- To the left, a toolbox of nodes that you can drop-and-drop to compose your story pack.
+
+### Node types
+
+The toolbox contains 5 types of nodes from which to choose. This chapter is here to help you choose which one fits your situation.
+
+#### Expert nodes
+
+Stage and action nodes are closely tied to the file format understood by the Story Teller. These nodes are not very intuitive to work with, and give you the most flexibility. **Be sure to know what you are doing or you may shoot yourself in the foot.**
+
+You can mix and match expert nodes with simplified nodes if you see fit. The editor got your back and won't let you make invalid links that do not follow the "golden rule".
+
+##### Stage node
+
+A Stage Node can play an audio file and/or display an image. There are a few options you can toggle to control what the user can or cannot do:
+
+* _Allow wheel selection_: whether the user can or cannot navigate the current "menu" / Action Node's list (you may want to disable this when playing a question or a story),
+* _Allow OK button_: whether the user can press OK (you may want to disable this when playing a question or a story),
+* _Allow HOME button_: whether the user can press HOME (you may want to disable this when playing a question),
+* _Allow PAUSE button_: whether the user can press HOME (you may want to enable this when playing a story),
+* _Enable autoplay_: whether the Story Teller should automatically play the OK transition when the audio file is done playing (you may want to enable this when playing a question or a story).
+
+##### Action node
+
+An Action Node is simply a list of items, each item pointing to a Stage Node. It may be used to create a "menu" from which the user can choose an option (when the wheel is enabled), or as a repository of stories or questions to play, or simply to transition from a Stage Node to another.
+
+#### Simplified nodes
+
+Simplified nodes encapsulate the most common behaviors you may want to use, without needing a deep understanding of the structure of a story pack.
+
+##### Cover node
+
+A story pack may only contain one Cover Node. It contains the images and audio that are played by the Story Teller when the user is choosing a story pack.
+
+##### Menu node
+
+A Menu Node can be used to ask a question to the user, and offer them a list of options to choose from. Each option can transition to a different node, be it a Story Node or even another Menu Node.
+
+##### Story node
+
+A Story Node only plays audio, and automatically goes back to the start of the story pack when done playing.
+
 
 # Recommendations regarding media assets
 
