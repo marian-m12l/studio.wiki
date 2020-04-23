@@ -1,3 +1,5 @@
+# Automate token retrieval (Windows batch file)
+
 The following batch file (.BAT) allows you to automatically retrieve the security token so that you can see the titles and images of the official Lunii stories when running Studio. 
 First plug in the Lunii box, and run the Luniistore. This will generate a security token. 
 Then run the following batch file (copy in a new file and call it token.bat)
