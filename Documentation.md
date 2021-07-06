@@ -70,6 +70,24 @@ Once you have created your first story from the Main Layout, the button to creat
 
 The toolbox contains 5 types of nodes from which to choose. This chapter is here to help you choose which one fits your situation.
 
+#### Simplified nodes
+
+Simplified nodes encapsulate the most common behaviors you may want to use, without needing a deep understanding of the structure of a story pack.
+
+![](https://user-images.githubusercontent.com/64407893/124559477-0cdac500-de3c-11eb-9f21-94be2e86be87.png)
+
+##### Cover node
+
+A story pack may only contain one Cover Node. It contains the images and audio that are played by the Story Teller when the user is choosing a story pack.
+
+##### Menu node
+
+A Menu Node can be used to ask a question to the user, and offer them a list of options to choose from. Each option can transition to a different node, be it a Story Node or even another Menu Node.
+
+##### Story node
+
+A Story Node only plays audio, and automatically goes back to the start of the story pack when done playing.
+
 #### Expert nodes
 
 Stage and action nodes are closely tied to the file format understood by the Story Teller. These nodes are not very intuitive to work with, and give you the most flexibility. **Be sure to know what you are doing or you may shoot yourself in the foot.**
@@ -89,23 +107,6 @@ A Stage Node can play an audio file and/or display an image. There are a few opt
 ##### Action node
 
 An Action Node is simply a list of items, each item pointing to a Stage Node. It may be used to create a "menu" from which the user can choose an option (when the wheel is enabled), or as a repository of stories or questions to play, or simply to transition from a Stage Node to another.
-
-#### Simplified nodes
-
-Simplified nodes encapsulate the most common behaviors you may want to use, without needing a deep understanding of the structure of a story pack.
-
-##### Cover node
-
-A story pack may only contain one Cover Node. It contains the images and audio that are played by the Story Teller when the user is choosing a story pack.
-
-##### Menu node
-
-A Menu Node can be used to ask a question to the user, and offer them a list of options to choose from. Each option can transition to a different node, be it a Story Node or even another Menu Node.
-
-##### Story node
-
-A Story Node only plays audio, and automatically goes back to the start of the story pack when done playing.
-
 
 # Recommendations regarding media assets
 
