@@ -2,6 +2,36 @@ This will be the main entry point to documentation, with table of contents and l
 
 # Install
 
+[General documentation is to be found here](https://github.com/marian-m12l/studio). The following is a summary + some issue solving.
+
+* Check if you have a running Java JDK 11+,
+* Download the [latest release](https://github.com/marian-m12l/studio/releases/latest) (alternatively, you can build the application),
+* Unzip the distribution archive,
+* Run the launcher script: either studio-linux.sh, studio-macos.sh or studio-windows.bat depending on your platform. You may need to make them executable first,
+* If it does not open automatically, open a browser and type the url http://localhost:8080 to load the web UI.
+
+Note: avoid running the script as superuser/administrator, as this may create permissions issues.
+
+## Solving some Windows issues
+
+### Driver installation
+On Windows, this application requires the _libusb_ driver to be installed. The easiest way to achieve this is to have the official Luniistore* software installed (but not running).
+
+### Launcher script tweaks
+In some cases you may need to tweak the launcher script "studio-windows.bat".
+
+If you have several JDK or SDK installations on your Windows, it may happen that things got messed up. To solve this, you can manually set the path to your Java JDK by adding this line after the @echo off
+
+`SET PATH="C:\Program Files\Java\jdk-14.0.1\bin"` (please check your own jdk path)
+
+I you moved your Windows user profile, chances are Studio can't find it anymore. In this case, change the relative DOT_STUDIO path %UserProfile%\.studio to the absolute path of your user profile.
+
+`set DOT_STUDIO=D:\Users\johndo\.studio` (change path according to your own)
+
+## Solving some MacOS issues
+
+## Solving some Linux issues
+
 # What's a story pack made of?
 
 Before you start making your own story packs, you may want to understand what it's made of, and what the Story Teller expects. Here is a brief introduction to the story pack structure.
