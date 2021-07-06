@@ -59,9 +59,12 @@ You'll see that there are more subtleties, that you can control what the user ca
 
 ## Editor
 
-The editor is the place where you make story packs. It is composed of two panes:
-- To the right, a canvas containing the graph defining your story pack,
-- To the left, a toolbox of nodes that you can drop-and-drop to compose your story pack.
+The editor is the place where you make story packs. It is composed of three panels :
+- Top panel, header of your story with file name, version, UUID, comments, thumbnail and options to Save | Import | Export | Clear pack,
+- To the left, a toolbox of nodes that you can drop-and-drop to compose your story pack,
+- To the right, a canvas containing the graph defining your story pack.
+
+Once you have created your first story from the Main Layout, the button to create a new one will disapear. To create a new story, you can either change an existing story name from the header to make a copy and/or use the _Clear pack_ button
 
 ### Node types
 
