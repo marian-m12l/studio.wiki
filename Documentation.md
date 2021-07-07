@@ -110,3 +110,4 @@ An Action Node is simply a list of items, each item pointing to a Stage Node. It
 
 # Recommendations regarding media assets
 
+_* Lunii is a registered trademark of Lunii SAS. I am (and this work is) in no way affiliated with Lunii SAS._
