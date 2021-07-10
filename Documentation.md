@@ -108,6 +108,16 @@ A Stage Node can play an audio file and/or display an image. There are a few opt
 
 An Action Node is simply a list of items, each item pointing to a Stage Node. It may be used to create a "menu" from which the user can choose an option (when the wheel is enabled), or as a repository of stories or questions to play, or simply to transition from a Stage Node to another.
 
+### Editing packs
+
+#### Adding nodes
+![](https://user-images.githubusercontent.com/64407893/125174076-1741e980-e1c3-11eb-9cc7-f0611a03108d.png)
+
+
+### Deleting nodes
+![](https://user-images.githubusercontent.com/64407893/125174129-69830a80-e1c3-11eb-9cc6-f67a9c3f2494.png)
+
+
 # Recommendations regarding media assets
 
 _* Lunii is a registered trademark of Lunii SAS. I am (and this work is) in no way affiliated with Lunii SAS._
