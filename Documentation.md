@@ -71,6 +71,14 @@ Once you have created your first story from the Main Layout, the button to creat
 
 ![](https://user-images.githubusercontent.com/64407893/125174308-ae5b7100-e1c4-11eb-8583-8389c93e041b.png)
 
+#### Settings
+
+* Opt out of announces:
+When opening the web UI, an announce may be displayed, if it is newer than the build time and the last display time. This is a way to communicate information to the users, such as an important update or in case a device-bricking bug appeared later on. This setting is an opt-out.
+
+* Allow enriched binary format (includes metadata):
+The binary/raw format supported by the lunii device does not contain as much metadata as you can have with the editable archive format. With this option, you can add such metadata while remaining compatible with the device. The added metadata are: the pack title and description (potentially truncated), nodes name (potentially truncated), group identifier, type, and position in the graph. This makes it possible to recover more data when converting back from the device into the editor. This works only for "binary / raw / lunii firmware v1" format for now, but could also support the newer "fs / lunii firmware v2" format in the future.
+
 ### Node types
 
 The toolbox contains 5 types of nodes from which to choose. This chapter is here to help you choose which one fits your situation.
@@ -80,8 +88,6 @@ The toolbox contains 5 types of nodes from which to choose. This chapter is here
 #### Simplified nodes
 
 Simplified nodes encapsulate the most common behaviors you may want to use, without needing a deep understanding of the structure of a story pack.
-
-![](https://user-images.githubusercontent.com/64407893/124559477-0cdac500-de3c-11eb-9f21-94be2e86be87.png)
 
 ##### Cover node
 
