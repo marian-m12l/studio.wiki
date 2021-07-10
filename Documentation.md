@@ -66,9 +66,16 @@ The editor is the place where you make story packs. It is composed of three pane
 
 Once you have created your first story from the Main Layout, the button to create a new one will disapear. To create a new story, you can either change an existing story name from the header to make a copy and/or use the _Clear pack_ button
 
+
+### Top menu
+
+![](https://user-images.githubusercontent.com/64407893/125174308-ae5b7100-e1c4-11eb-8583-8389c93e041b.png)
+
 ### Node types
 
 The toolbox contains 5 types of nodes from which to choose. This chapter is here to help you choose which one fits your situation.
+
+![](https://user-images.githubusercontent.com/64407893/125174358-3a6d9880-e1c5-11eb-8420-fb890e6213ee.png)
 
 #### Simplified nodes
 
@@ -114,9 +121,47 @@ An Action Node is simply a list of items, each item pointing to a Stage Node. It
 ![](https://user-images.githubusercontent.com/64407893/125174076-1741e980-e1c3-11eb-9cc7-f0611a03108d.png)
 
 
-### Deleting nodes
+#### Deleting nodes
 ![](https://user-images.githubusercontent.com/64407893/125174129-69830a80-e1c3-11eb-9cc6-f67a9c3f2494.png)
 
+#### Copying nodes
+![](https://user-images.githubusercontent.com/64407893/125174347-2164e780-e1c5-11eb-83a6-976f3baa9c71.png)
+
+#### Adding assets to nodes
+
+![](https://user-images.githubusercontent.com/64407893/125174367-52451c80-e1c5-11eb-8723-0ca8584f7df7.png)
+
+![](https://user-images.githubusercontent.com/64407893/125174386-7d2f7080-e1c5-11eb-9099-c6568b7b4b23.png)
+
+#### Linking nodes
+
+##### Linking simple nodes
+
+![](https://user-images.githubusercontent.com/64407893/125174410-9cc69900-e1c5-11eb-8274-186e6504c88f.png)
+
+##### Linking expert nodes
+
+![](https://user-images.githubusercontent.com/64407893/125174429-ba93fe00-e1c5-11eb-9eb1-97a13de870d6.png)
+
+##### Mix and match nodes
+
+![](https://user-images.githubusercontent.com/64407893/125174452-efa05080-e1c5-11eb-9030-067ea500c90e.png)
+
+#### Customizing node links
+
+![](https://user-images.githubusercontent.com/64407893/125174471-0fd00f80-e1c6-11eb-8a90-99c15feda35f.png)
+
+![](https://user-images.githubusercontent.com/64407893/125174505-3db55400-e1c6-11eb-973d-be3445fe072b.png)
+
+#### Error checking & testing
+
+##### Virtual Lunii
+
+![](https://user-images.githubusercontent.com/64407893/125174540-5c1b4f80-e1c6-11eb-9e5c-2dd3c684b936.png)
+
+##### Error checker
+
+![](https://user-images.githubusercontent.com/64407893/125174567-8ff67500-e1c6-11eb-8eb9-c7f6ccab3cd6.png)
 
 # Recommendations regarding media assets
 
