@@ -171,4 +171,20 @@ An Action Node is simply a list of items, each item pointing to a Stage Node. It
 
 # Recommendations regarding media assets
 
+##Images
+Image files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
+
+PNG
+JPEG
+BMP (24-bits)
+Image dimensions must be 320x240. Images may use colors, even though some colors may not render accurately due to the screen being behind the plastic cover. Bear in mind that the color of the cover may change.
+
+##Audio
+Audio files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
+
+MP3
+OGG/Vorbis
+WAVE (signed 16-bits, mono, 32000 Hz)
+MP3 and OGG files are expected to be sampled at 44100Hz.
+
 _* Lunii is a registered trademark of Lunii SAS. I am (and this work is) in no way affiliated with Lunii SAS._
