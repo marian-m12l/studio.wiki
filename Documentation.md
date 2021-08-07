@@ -126,7 +126,6 @@ An Action Node is simply a list of items, each item pointing to a Stage Node. It
 #### Adding nodes
 ![](https://user-images.githubusercontent.com/64407893/125174076-1741e980-e1c3-11eb-9cc7-f0611a03108d.png)
 
-
 #### Deleting nodes
 ![](https://user-images.githubusercontent.com/64407893/125174129-69830a80-e1c3-11eb-9cc6-f67a9c3f2494.png)
 
@@ -138,6 +137,22 @@ An Action Node is simply a list of items, each item pointing to a Stage Node. It
 ![](https://user-images.githubusercontent.com/64407893/125174367-52451c80-e1c5-11eb-8723-0ca8584f7df7.png)
 
 ![](https://user-images.githubusercontent.com/64407893/125174386-7d2f7080-e1c5-11eb-9099-c6568b7b4b23.png)
+
+##### Images
+Image files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
+
+PNG
+JPEG
+BMP (24-bits)
+Image dimensions must be 320x240. Images may use colors, even though some colors may not render accurately due to the screen being behind the plastic cover. Bear in mind that the color of the cover may change.
+
+##### Audio
+Audio files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
+
+MP3
+OGG/Vorbis
+WAVE (signed 16-bits, mono, 32000 Hz)
+MP3 and OGG files are expected to be sampled at 44100Hz.
 
 #### Linking nodes
 
