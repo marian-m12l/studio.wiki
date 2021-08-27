@@ -114,7 +114,7 @@ A Stage Node can play an audio file and/or display an image. There are a few opt
 * _Allow wheel selection_: whether the user can or cannot navigate the current "menu" / Action Node's list (you may want to disable this when playing a question or a story),
 * _Allow OK button_: whether the user can press OK (you may want to disable this when playing a question or a story),
 * _Allow HOME button_: whether the user can press HOME (you may want to disable this when playing a question),
-* _Allow PAUSE button_: whether the user can press HOME (you may want to enable this when playing a story),
+* _Allow PAUSE button_: whether the user can press PAUSE (you may want to enable this when playing a story),
 * _Enable autoplay_: whether the Story Teller should automatically play the OK transition when the audio file is done playing (you may want to enable this when playing a question or a story).
 
 ##### Action node
@@ -186,7 +186,7 @@ MP3 and OGG files are expected to be sampled at 44100Hz.
 
 # Recommendations regarding media assets
 
-##Images
+## Images
 Image files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
 
 PNG
@@ -194,7 +194,7 @@ JPEG
 BMP (24-bits)
 Image dimensions must be 320x240. Images may use colors, even though some colors may not render accurately due to the screen being behind the plastic cover. Bear in mind that the color of the cover may change.
 
-##Audio
+## Audio
 Audio files may use the following formats (formats marked with asterisks are automatically converted when transferring to the device) :
 
 MP3
