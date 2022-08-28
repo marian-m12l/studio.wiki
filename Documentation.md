@@ -202,4 +202,22 @@ OGG/Vorbis
 WAVE (signed 16-bits, mono, 32000 Hz)
 MP3 and OGG files are expected to be sampled at 44100Hz.
 
+Audio files will be correctly rendered by device if peak is normalized at 0dB
+
+### Hint for Linux
+
+If you have a lot of audio to record on linux, this small command line script will do the recording and the normalization:
+
+```bash
+# Record sound via command line, press Ctrl+C to stop
+arecord --rate 44100 -vv -fdat /tmp/out.wav
+# Compute needed gain
+A=$(echo "-0.1-( $(ffmpeg -i /tmp/out.wav -af 'volumedetect' -f null /dev/null 2>&1|grep max_volume|cut -f 5 -d" ") )"|bc -l)
+# Convert to mp3 and ajust volume
+ffmpeg -i /tmp/out.wav -vn -af "volume=${A}dB" /tmp/out.mp3
+# Move file to output and clean
+mv -f /tmp/out.mp3 $1
+rm /tmp/out.wav
+```
+
 _* Lunii is a registered trademark of Lunii SAS. I am (and this work is) in no way affiliated with Lunii SAS._
